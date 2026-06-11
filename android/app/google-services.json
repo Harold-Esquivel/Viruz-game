@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "512156137447",
+    "project_id": "virusgame-29e75",
+    "storage_bucket": "virusgame-29e75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512156137447:android:f54caf1eba3163d841af42",
+        "android_client_info": {
+          "package_name": "com.example.game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6107psQpJOCLWqrYEB1W7ufRZV_rmKrY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512156137447:android:44bb18241515702c41af42",
+        "android_client_info": {
+          "package_name": "com.virusgame.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6107psQpJOCLWqrYEB1W7ufRZV_rmKrY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
